@@ -84,5 +84,6 @@ Use the following skills when working on related files:
 | `README.md` | `/readme` |
 | `.github/workflows/*.yml` | `/ci-workflow` |
 | `*.tsx`, `*.jsx`, `components/**` | `react-patterns`, `react-testing` — for React-specific work invoke `/react-review`, `/react-build`, `/react-test` |
+| Video montage, SFX, sound design (`*.mp4`, `*.wav`, Remotion/HyperFrames renders) | `video-sound-design` — verify audio by measurement (transcript, frames, LUFS), source real licensed sounds (Openverse), place them on measured cuts (Real SFX), listen and check with earshot |
 
 When spawning subagents, always pass conventions from the respective skill into the agent's prompt.
